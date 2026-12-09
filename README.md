@@ -36,6 +36,10 @@ Mellékelve a KICAD Projekt.
 
 ---
 
+**Pozitiv-hoz AO3401A kell a másik nem**
+
+---
+
 <img width="4000" height="2252" alt="20261206_160911" src="https://github.com/user-attachments/assets/c8841a52-b83c-4f38-8dbb-2b5595d34084" />
 
 ---
