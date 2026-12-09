@@ -28,7 +28,7 @@ Háttér képes módban kiírja a wifi hálózat nevét, ip-címét, dátumot. e
 
 ---
 
-Mellékelve a KICAD Projekt.
+**Mellékelve a KICAD Projekt, és szoftver. Visual Stusio Code-ba.**
 
 ---
 
