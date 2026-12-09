@@ -1,5 +1,4 @@
-A projekt egy NIXIE órát szimulál, ESP32-S3-N16R8-as chip-el és 6db ST7789-170X320-as kijelzőkkel.
-2 kijelzési mód közül lehet választani.
+A projekt egy NIXIE órát szimulál, ESP32-S3-N16R8-as chip-el és 6db ST7789-170X320-as kijelzőkkel.2 kijelzési mód közül lehet választani.
 ---
 1. különböző háttérképes és karakteres kijelzés,
 2. ---
