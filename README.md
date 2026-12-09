@@ -9,3 +9,4 @@ Megadható időnkénti bemondás.
 Megadható csendes idő szak, amikor az idő bemondás inaktív lesz.
 Az óra rendelkezik fény érzékeléssel, ami ha kevesebb fény éri sötétebb lesz a kijelző, (éjszakai üzemmód).
 Beállítható karakter méret, stílus, és szin. 
+A készülék alkalmas lesz hang vezérlésre is, de ez még "nem aktív".
