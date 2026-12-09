@@ -28,6 +28,10 @@ Háttér képes módban kiírja a wifi hálózat nevét, ip-címét, dátumot. e
 
 ---
 
+Mellékelve a KICAD Projekt.
+
+---
+
 **A nyák lapon a pozitív és negatív BLK-s kijelző kivan vezetékezve. Negativ-hoz a N-MOSFET-et "AO3400A" kell beültetni a másikat nem kell.**
 
 ---
@@ -41,12 +45,12 @@ Háttér képes módban kiírja a wifi hálózat nevét, ip-címét, dátumot. e
 ---
 
 <p align="center">
-  <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/e1223fae-8edd-411f-bc0b-ad7758cd9731" />
-  <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/0c8f49e1-566b-4bda-92ea-7d2c83335303" />
-  <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/45c6353a-34de-433f-b3c8-7599abd468b4" />
-  <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/efdffeab-4a1d-47ae-aa22-ff7d573167bf" />
-  <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/b9aa1bda-7be8-43b8-be31-1a4bd0c67176" />
-  <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/92edc6e0-a776-410b-b2ba-af652975a293" />
+  <img width="100" height="188" alt="0" src="https://github.com/user-attachments/assets/e1223fae-8edd-411f-bc0b-ad7758cd9731" />
+  <img width="100" height="188" alt="0" src="https://github.com/user-attachments/assets/0c8f49e1-566b-4bda-92ea-7d2c83335303" />
+  <img width="100" height="188" alt="0" src="https://github.com/user-attachments/assets/45c6353a-34de-433f-b3c8-7599abd468b4" />
+  <img width="100" height="188" alt="0" src="https://github.com/user-attachments/assets/efdffeab-4a1d-47ae-aa22-ff7d573167bf" />
+  <img width="100" height="188" alt="0" src="https://github.com/user-attachments/assets/b9aa1bda-7be8-43b8-be31-1a4bd0c67176" />
+  <img width="100" height="188" alt="0" src="https://github.com/user-attachments/assets/92edc6e0-a776-410b-b2ba-af652975a293" />
 </p>
 
 ---
