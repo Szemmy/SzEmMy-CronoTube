@@ -14,6 +14,7 @@ Beállítható karakter méret, stílus, és szin.
 A készülék alkalmas lesz hang vezérlésre is, de ez még "nem aktív".
 Wifi kapcsolatnál külsö hőmérséklet, légnyomás, pára tartalom mérés.
 Internet nélkül egy belső mérő eszköz méri az adatokat.
+Háttér képes módban kiírja a wifi hálózat nevét, ip-címét, dátumot. egy egy kijelző alá.
 
 ---
 
