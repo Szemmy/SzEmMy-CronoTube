@@ -15,7 +15,8 @@ A készülék alkalmas lesz hang vezérlésre is, de ez még "nem aktív".
 Wifi kapcsolatnál külsö hőmérséklet, légnyomás, pára tartalom mérés.
 Internet nélkül egy belső mérő eszköz méri az adatokat.
 Háttér képes módban kiírja a wifi hálózat nevét, ip-címét, dátumot. egy egy kijelző alá.
-**A myák lapon a pozitív és negatív BLK-s kijelző kivan vezetékezve. Negativ-hoz a N-MOSFET-et "AO3400A" kell beültetni a másikat nem kell.**
+
+**A nyák lapon a pozitív és negatív BLK-s kijelző kivan vezetékezve. Negativ-hoz a N-MOSFET-et "AO3400A" kell beültetni a másikat nem kell.**
 
 ---
 
