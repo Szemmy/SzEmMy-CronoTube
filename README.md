@@ -19,13 +19,27 @@ Internet nélkül egy belső mérő eszköz méri az adatokat.
 ---
 <img width="4000" height="2252" alt="20261209_190519" src="https://github.com/user-attachments/assets/e95b44c1-0584-489e-800f-9c5ab7e87a2f" />
 ---
+
 <p align="center">
-  ---
   <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/e1223fae-8edd-411f-bc0b-ad7758cd9731" />
   <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/0c8f49e1-566b-4bda-92ea-7d2c83335303" />
   <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/45c6353a-34de-433f-b3c8-7599abd468b4" />
   <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/efdffeab-4a1d-47ae-aa22-ff7d573167bf" />
   <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/b9aa1bda-7be8-43b8-be31-1a4bd0c67176" />
   <img width="170" height="320" alt="0" src="https://github.com/user-attachments/assets/92edc6e0-a776-410b-b2ba-af652975a293" />
-  ---
 </p>
+
+---
+<img width="1918" height="978" alt="ESP_S3_TUBE_CLOK" src="https://github.com/user-attachments/assets/0025329f-a1cc-47a0-a30e-e592863227c9" />
+---
+<img width="1918" height="978" alt="ESP_S3_TUBE_CLOK_2" src="https://github.com/user-attachments/assets/d4459715-bf92-4f13-8b20-aa35886256d3" />
+---
+<img width="1918" height="978" alt="ESP_S3_TUBE_CLOK_1" src="https://github.com/user-attachments/assets/6929cfb6-60ef-4a38-b64b-a5cceddbdf0b" />
+---
+<img width="1920" height="1080" alt="ESP_S3_TUBE_CLOK_sch_01" src="https://github.com/user-attachments/assets/6e776ec1-faad-4f29-8ea6-c0d515f43c71" />
+---
+
+
+
+
+
