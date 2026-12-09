@@ -14,10 +14,15 @@ Beállítható karakter méret, stílus, és szin.
 A készülék alkalmas lesz hang vezérlésre is, de ez még "nem aktív".
 Wifi kapcsolatnál külsö hőmérséklet, légnyomás, pára tartalom mérés.
 Internet nélkül egy belső mérő eszköz méri az adatokat.
+
 ---
+
 <img width="4000" height="2252" alt="20261206_160911" src="https://github.com/user-attachments/assets/c8841a52-b83c-4f38-8dbb-2b5595d34084" />
+
 ---
+
 <img width="4000" height="2252" alt="20261209_190519" src="https://github.com/user-attachments/assets/e95b44c1-0584-489e-800f-9c5ab7e87a2f" />
+
 ---
 
 <p align="center">
