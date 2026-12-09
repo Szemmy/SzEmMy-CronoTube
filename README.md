@@ -30,14 +30,23 @@ Internet nélkül egy belső mérő eszköz méri az adatokat.
 </p>
 
 ---
+
 <img width="1918" height="978" alt="ESP_S3_TUBE_CLOK" src="https://github.com/user-attachments/assets/0025329f-a1cc-47a0-a30e-e592863227c9" />
+
 ---
+
 <img width="1918" height="978" alt="ESP_S3_TUBE_CLOK_2" src="https://github.com/user-attachments/assets/d4459715-bf92-4f13-8b20-aa35886256d3" />
+
 ---
+
 <img width="1918" height="978" alt="ESP_S3_TUBE_CLOK_1" src="https://github.com/user-attachments/assets/6929cfb6-60ef-4a38-b64b-a5cceddbdf0b" />
+
 ---
+
 <img width="1920" height="1080" alt="ESP_S3_TUBE_CLOK_sch_01" src="https://github.com/user-attachments/assets/6e776ec1-faad-4f29-8ea6-c0d515f43c71" />
+
 ---
+
 
 
 
