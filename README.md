@@ -14,13 +14,13 @@ Megadható időnkénti bemondás.
 
 Megadható csendes idő szak, amikor az idő bemondás inaktív lesz.
 
-Az óra rendelkezik fény érzékeléssel, ami ha kevesebb fény éri sötétebb lesz a kijelző, (éjszakai üzemmód).
+Az óra rendelkezik fény érzékeléssel **VEML7700**, ami ha kevesebb fény éri sötétebb lesz a kijelző, (éjszakai üzemmód).
 
 Beállítható karakter méret, stílus, és szin. 
 
 A készülék alkalmas lesz hang vezérlésre is, de ez még "nem aktív".
 
-Wifi kapcsolatnál külsö hőmérséklet, légnyomás, pára tartalom mérés.
+Wifi kapcsolatnál külsö hőmérséklet, légnyomás, pára tartalom mérés **AHT20+BMP280**.
 
 Internet nélkül egy belső mérő eszköz méri az adatokat.
 
